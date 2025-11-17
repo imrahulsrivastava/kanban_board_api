@@ -1,0 +1,28 @@
+# Environment files
+/**/*.env
+/**/*.env.*
+
+# Logs
+/**/*.log
+
+# Minified assets
+/**/*.min.js
+
+# Maps
+/**/*.map
+
+# Images
+/**/*.png
+/**/*.jpg
+/**/*.jpeg
+/**/*.svg
+/**/*.webp
+/**/*.gif
+
+# Lockfiles
+/package-lock.json
+
+# System files
+/**/.DS_Store
+/**/*.DS_Store
+/**/*.Thumbs.db

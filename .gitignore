@@ -1,0 +1,56 @@
+############################################
+# File types only — no directory names
+############################################
+
+# Node modules (file pattern)
+node_modules
+
+# Environment files
+!/**/*.env
+/**/*.env.*
+
+# Logs
+/**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor configs / metadata
+/**/.DS_Store
+/**/*.DS_Store
+/**/*.Thumbs.db
+
+# Cache artifacts
+/**/*.cache
+/**/*.tmp
+
+# Build outputs (file-type based)
+**/*.bundle.js
+**/*.chunk.js
+**/*.min.js
+**/*.map
+
+# TypeScript build info
+**/*.tsbuildinfo
+
+# Images
+/**/*.png
+/**/*.jpg
+/**/*.jpeg
+/**/*.svg
+/**/*.gif
+/**/*.webp
+
+# Coverage outputs
+/**/*.lcov
+/**/*.lcov.info
+
+# DB files
+/**/*.sqlite
+/**/*.sqlite3
+
+# Lock files (optional)
+# /package-lock.json
+# /yarn.lock
+# /pnpm-lock.yaml
